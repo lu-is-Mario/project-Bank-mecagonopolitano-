@@ -1,0 +1,170 @@
+body{
+    background-color:#fafafa;
+    content: cover;
+}
+
+h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    color:#312f2c;
+    width: 100%;
+    height: 15%;
+    position: absolute;
+    top: 0;
+}
+
+#login-contener{
+
+  position: relative;  /* contenedor de referencia */
+  width: 50%;
+  margin: 6rem auto 0;
+  height:95%;
+  min-height: 400px;
+  background: #312f2c;
+  padding: 1rem;
+  box-sizing: border-box;        /* evita que hijos sobresalgan visualmente */
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 2em;
+  box-shadow: #312f2c;
+   
+}
+
+#login-form{
+    position: relative;
+    width: 80%;
+    height: 40%;
+    margin:1rem;
+}
+#login-username-label{
+    color:#fafafa;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+    font-size:10px;
+    margin:0.5rem 0 0.25rem 0.5rem;
+    display: block;
+    text-align: left;
+}
+#login-username{
+    color:#fafafa;
+    margin-bottom: 1rem;
+    width: 85%;
+    height: 15%;
+    border-radius: 8px;
+    background-color: transparent;
+    border: solid;
+    border-color: #fafafa;
+}
+#user{
+    margin: 1rem;
+}
+#login-button{
+    width: 90%;
+    height: 20%;
+    background: transparent;
+    color: white;
+    font-size: 16px;
+    border: solid;
+    border-color: #fafafa;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#registerForm{
+    position: relative;
+    width: 80%;
+    height: 40%;
+    top:40%;
+    margin-top: 1rem;           /* separa del primer formulario */
+    padding-top: 2.25rem;       /* espacio para título y la línea */
+    border-top: 1px solid rgba(250, 250, 250, 0.5); /* línea fina entre formularios */
+}
+#register-username-label{
+    color:#fafafa;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+    font-size:10px;
+    margin:0.5rem 0 0.25rem 0.5rem;
+    display: block;
+    text-align: left;
+}
+#currency-label{
+    color:#fafafa;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+    font-size:10px;
+    margin:0.5rem 0 0.25rem 0.5rem;
+    display: block;
+    text-align: left;
+}
+#description-label{
+    color:#fafafa;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+    font-size:10px;
+    margin:0.5rem 0 0.25rem 0.5rem;
+    display: block;
+    text-align: left;
+}
+#balance-label{
+    color:#fafafa;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+    font-size:10px;
+    margin:0.5rem 0 0.25rem 0.5rem;
+    display: block;
+    text-align: left;
+}
+
+.register-input{
+     color:#fafafa;
+    margin-bottom: 1rem;
+    width: 85%;
+    height: 15%;
+    border-radius: 8px;
+    background-color: transparent;
+    border: solid;
+    border-color: #fafafa;
+}
+
+#register-button{
+    width: 90%;
+    height: 20%;
+    background: transparent;
+    color: white;
+    font-size: 16px;
+    border: solid;
+    border-color: #fafafa;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Título visual (h2) sobre el primer formulario */
+#login-form::before {
+    content: "login";
+    display: block;
+    color: #fafafa;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0.5rem;
+}
+
+/* Divisor con "or" + título visual (h2) sobre el segundo formulario */
+#registerForm::after {
+    content: "or";
+    position: absolute;
+    top: calc(-0.75rem); /* centrado sobre la línea */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #312f2c; /* mismo fondo del contenedor para "cortar" la línea */
+    padding: 0 0.5rem;
+    color: #fafafa;
+    font-size: 0.9rem;
+}
+
+/* Título visual (h2) sobre el segundo formulario */
+#registerForm::before {
+    content: "regitro";
+    display: block;
+    color: #fafafa;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0.5rem;
+}

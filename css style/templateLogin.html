@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank App</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="app.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </head>
+  <body>
+
+        <h1 id="bank-log">Banco Mecagopolitano </h1>
+        <section id="login-contener">
+
+            <form id="login-form" action="javascript:login()">
+            <label  id="login-username-label" for="username">Username</label>
+            <input id="login-username" name="username" type="text">           ...
+            <div id="loginError"></div>
+            <button id="login-button">iniciar sesion</button>
+            </form>
+
+            <form id="registerForm" action="javascript:register()" method="POST">
+              <label id="register-username-label" for="user">Username</label>
+              <input class="register-input" id="user" name="user" type="text" required minlength="3">
+              <div id="error-register"></div>
+              <label id="currency-label" for="currency">Currency</label>
+              <input class="register-input" id="currency" name="currency" type="text" value="$">
+              <label id="description-label" for="description">Description</label>
+              <input class="register-input" id="description" name="description" type="text">
+              <label id="balance-label" for="balance">Current balance</label>
+              <input class="register-input" id="balance" name="balance" type="number" value="0">
+              <button id="register-button">Register</button>
+              </form>
+
+        </section>
+  </body>
+</html>
